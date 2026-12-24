@@ -220,7 +220,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>{
 const $=id=>document.getElementById(id);
 const works=[
- {v:'nail',t:'네일샵 시술 과정 쇼츠',d:'가로로 찍은 원본 4개(약 2분)를 36초 세로 영상으로. 완성된 손부터 보여주고 과정은 3단계로 나눴습니다.',k:['라이트','컷 편집','단계별 자막','배속']},
+ {v:'nail',t:'네일샵 시술 과정 쇼츠',d:'가로로 찍은 원본 4개(약 2분)를 36초 세로 영상으로. 완성된 손부터 보여주고 과정은 3단계로 나눴습니다. 가격은 라이트 5만원에 길이 추가(31~60초) 5만원, 총&nbsp;10만원입니다.',k:['라이트 + 길이 추가','컷 편집','단계별 자막','배속']},
  {v:'ba',t:'편집 전후 비교',d:'위가 받은 원본, 아래가 완성본입니다. 빈 구간을 자르고 손과 디자인이 크게 보이게 세로로 잘랐습니다.',k:['세로 변환','속도 조절','음악']},
  {v:'motion',t:'상가 분양 모션그래픽',d:'촬영 영상 없이 층수, 세대수, 위치, 일정 자료만으로 만든 24초 영상입니다. 실제 정보는 가렸습니다.',k:['프리미엄','숫자 애니메이션','위치 개념도']}];
 $('works').innerHTML=works.map(w=>`<div class="w"><div class="phone"><video src="media/${w.v}.mp4" poster="media/${w.v}.jpg" muted loop playsinline preload="metadata"></video></div><h3>${w.t}</h3><p>${w.d}</p><ul>${w.k.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
